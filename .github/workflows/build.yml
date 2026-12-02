@@ -126,14 +126,12 @@ jobs:
             libgtkspell-dev
             libgtkspell3-3-dev
             # geaniuspaste/updatechecker
-            libsoup2.4-dev
             libsoup-3.0-dev
             # git-changebar
             libgit2-dev
             # markdown
             libmarkdown2-dev
             # markdown/webhelper
-            libwebkit2gtk-4.0-dev
             libwebkit2gtk-4.1-dev
             # pretty-printer
             libxml2-dev
